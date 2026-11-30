@@ -17,6 +17,11 @@
             "automerge": false
         },
         {
+            "matchManagers": ["github-actions"],
+            "matchUpdateTypes": ["major"],
+            "automerge": true
+        },
+        {
             // the apiserver and frontend are released together with the same version
             "matchPackageNames": ["DependencyTrack/dependency-track", "DependencyTrack/frontend"],
             "groupName": "Dependency-Track"
