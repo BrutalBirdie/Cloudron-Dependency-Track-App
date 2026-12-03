@@ -11,3 +11,6 @@
 
 [1.0.3]
 * Update Dependency-Track to v5.2.2
+
+[1.0.4]
+* Update cloudron/base Docker tag to v6.0.2
